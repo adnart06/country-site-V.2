@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Discover stories about Mexican art, traditions, and contemporary culture in MX Magazine.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News | MX Magazine</title>
+  <link rel="icon" href="images/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="styles/styles/style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Home">
+      <img src="images/logo-black.png" alt="MX Magazine" width="2133" height="1657">
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#origen">Origins</a>
+      <a href="index.html#tradicion">Tradition</a>
+      <a href="unesco.html">UNESCO</a>
+      <a href="noticias.html" aria-current="page">News</a>
+      <a href="creditos.html">Credits</a>
+      <a href="contacto.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- NEWS BANNER -->
+    <div class="news-banner">
+      <img src="images/news-banner.webp"
+           alt="The Metropolitan Cathedral and the Zócalo in Mexico City">
+    </div>
+
+    <!-- NEWS CONTENT -->
+    <section class="news-page">
+      <div class="news-container">
+
+        <!-- INTRO -->
+        <div class="news-intro">
+          <h1>Culture in motion</h1>
+
+          <p>
+            Mexico is a place of contrasts, creativity, and evolving traditions.
+            We explore the stories, trends, and ideas that shape our identity
+            through art, design, and contemporary culture.
+          </p>
+
+          <h2>Catch up on the latest</h2>
+        </div>
+
+        <!-- SIX NEWS CARDS -->
+        <div class="news-grid">
+
+          <button class="news-card" type="button"
+                  data-news-title="The Ribera Center for Culture and the Arts: the artistic heart of Lake Chapala"
+                  data-news-description="The lakeside cultural center hosts arts and cultural activities near Lake Chapala in Jalisco."
+                  data-news-image="images/news-1.webp">
+            <img src="images/news-1.webp"
+                 alt=""
+                 loading="lazy">
+            <span class="news-card-overlay">
+              <span class="news-card-title">
+                The Ribera Center for Culture and the Arts: the artistic heart
+                of Lake Chapala
+              </span>
+            </span>
+          </button>
+
+          <button class="news-card" type="button"
+                  data-news-title="“Amor eterno,” a Day of the Dead song by Juan Gabriel"
+                  data-news-description="Juan Gabriel’s song accompanies many people as they remember their loved ones."
+                  data-news-image="images/news-2.webp">
+            <img src="images/news-2.webp"
+                 alt=""
+                 loading="lazy">
+            <span class="news-card-overlay">
+              <span class="news-card-title">
+                “Amor eterno,” a Day of the Dead song by Juan Gabriel
+              </span>
+            </span>
+          </button>
+
+          <button class="news-card" type="button"
+                  data-news-title="Night of the Stars returns to Mexico City in 2026"
+                  data-news-description="Night of the Stars brings astronomy enthusiasts together to observe and learn about the night sky."
+                  data-news-image="images/news-3.webp">
+            <img src="images/news-3.webp"
+                 alt=""
+                 loading="lazy">
+            <span class="news-card-overlay">
+              <span class="news-card-title">
+                Night of the Stars returns to Mexico City in 2026
+              </span>
+            </span>
+          </button>
+
+          <button class="news-card" type="button"
+                  data-news-title="Mexico’s street altars: overlooked spaces of faith"
+                  data-news-description="Street altars show how everyday life shares space with different expressions of faith."
+                  data-news-image="images/news-4.webp">
+            <img src="images/news-4.webp"
+                 alt=""
+                 loading="lazy">
+            <span class="news-card-overlay">
+              <span class="news-card-title">
+                Mexico’s street altars: overlooked spaces of faith
+              </span>
+            </span>
+          </button>
+
+          <button class="news-card" type="button"
+                  data-news-title="Guanajuato Day of the Dead Festival 2026: traditions from beyond the grave"
+                  data-news-description="Guanajuato’s streets and plazas host cultural activities during the Day of the Dead season."
+                  data-news-image="images/news-5.webp">
+            <img src="images/news-5.webp"
+                 alt=""
+                 loading="lazy">
+            <span class="news-card-overlay">
+              <span class="news-card-title">
+                Guanajuato Day of the Dead Festival 2026: traditions from
+                beyond the grave
+              </span>
+            </span>
+          </button>
+
+          <button class="news-card" type="button"
+                  data-news-title="National Day of the Magical Towns: 25 years of celebrating Mexico"
+                  data-news-description="The Magical Towns program highlights Mexican communities for their landscapes, traditions, and heritage."
+                  data-news-image="images/news-6.webp">
+            <img src="images/news-6.webp"
+                 alt=""
+                 loading="lazy">
+            <span class="news-card-overlay">
+              <span class="news-card-title">
+                National Day of the Magical Towns: 25 years of celebrating
+                Mexico
+              </span>
+            </span>
+          </button>
+
+        </div>
+
+        <!-- NEWSLETTER MOVED FROM CONTACT PAGE -->
+        <section class="news-newsletter">
+
+          <hr class="contact-divider">
+
+          <div class="newsletter">
+            <h2>Newsletter</h2>
+
+            <p>
+              Subscribe to our newsletter for the latest updates.
+            </p>
+
+            <h3>
+              Enter your email address to subscribe
+            </h3>
+
+            <form id="newsletterForm" method="post">
+              <label for="newsletterEmail">
+                Email address
+              </label>
+
+              <input type="email"
+                     id="newsletterEmail"
+                     aria-describedby="newsletterHint"
+                     name="newsletterEmail"
+                     placeholder="EMAIL"
+                     autocomplete="email"
+                     required>
+
+              <p id="newsletterHint" class="newsletter-hint">
+                Enter your email address to subscribe.
+                Example: name@example.com
+              </p>
+
+              <button type="submit">SUBSCRIBE</button>
+
+              <p id="newsletterStatus" class="form-status"
+                 role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- NEWS PREVIEW DIALOG -->
+  <dialog id="newsDialog" class="news-dialog"
+          aria-labelledby="newsDialogTitle">
+    <button type="button" class="news-dialog-close"
+            aria-label="Close news preview">×</button>
+
+    <img id="newsDialogImage" src="images/news-1.webp"
+         alt="News article image">
+
+    <h2 id="newsDialogTitle">Preview</h2>
+
+    <p id="newsDialogDescription"></p>
+  </dialog>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="images/logo-white.png" alt="MX Magazine" width="2133" height="1657">
+    </div>
+
+    <div class="footer-sign">
+      <p>
+        +adrianruiz2026<br>
+        Educational project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

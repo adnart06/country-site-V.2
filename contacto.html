@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Learn how Mixquic in Mexico City commemorates the Day of the Dead and share your story with MX Magazine.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | MX Magazine</title>
+  <link rel="icon" href="images/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="styles/styles/style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Home">
+      <img src="images/logo-black.png" alt="MX Magazine" width="2133" height="1657">
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#origen">Origins</a>
+      <a href="index.html#tradicion">Tradition</a>
+      <a href="unesco.html">UNESCO</a>
+      <a href="noticias.html">News</a>
+      <a href="creditos.html">Credits</a>
+      <a href="contacto.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- CONTACT BANNER -->
+    <div class="contact-banner">
+      <img src="images/city-mx.webp"
+           alt="Panoramic view of Mexico City">
+    </div>
+
+    <!-- CONTACT PANEL -->
+    <section class="contact-page">
+      <div class="contact-panel">
+
+        <div class="contact-details">
+          <h1>Contact</h1>
+
+          <p>
+            How is the Day of the Dead celebrated in your community?
+            Share your story with the MX Magazine editorial team.
+          </p>
+
+          <div class="contact-person">
+            <h2>Day of the Dead in Mixquic</h2>
+            <p>
+              In San Andrés Mixquic, southeast of Mexico City, families decorate
+              graves with flowers and candles. During the Alumbrada, candles
+              light the cemetery as families remember their departed loved ones.
+            </p>
+          </div>
+
+          <div class="contact-person">
+            <h2>Mx Magazine</h2>
+            <p>
+              Adrian Ruiz<br>
+              Content Director<br>
+              <a href="mailto:a.ruiz@mx-magazine.com">
+                a.ruiz@mx-magazine.com
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <section class="contact-form-section">
+          <h2>Write to us</h2>
+
+          <form id="contactForm" class="contact-form" method="post" aria-describedby="contactHint">
+            <p id="contactHint">Fields marked with an asterisk (*) are required. This is a demonstration form.</p>
+            <div class="contact-form-grid">
+
+              <div class="form-group">
+                <label for="nombre">Name*</label>
+                <input type="text" id="nombre" name="nombre"
+                       autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="correo">Email*</label>
+                <input type="email" id="correo" name="correo"
+                       autocomplete="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">Phone</label>
+                <input type="tel" id="telefono" name="telefono"
+                       autocomplete="tel">
+              </div>
+
+              <div class="form-group">
+                <label for="empresa">Company name</label>
+                <input type="text" id="empresa" name="empresa" autocomplete="organization">
+              </div>
+
+              <div class="form-group full-width">
+                <label for="asunto">Subject*</label>
+                <input type="text" id="asunto" name="asunto" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="comentarios">Comments*</label>
+                <textarea id="comentarios" name="comentarios"
+                          rows="7" required></textarea>
+              </div>
+
+            </div>
+
+            <div class="contact-submit">
+              <button type="submit">SEND</button>
+            </div>
+
+            <p id="contactStatus" class="form-status"
+               role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="images/logo-white.png" alt="MX Magazine" width="2133" height="1657">
+    </div>
+
+    <div class="footer-sign">
+      <p>
+        +adrianruiz2026<br>
+        Educational project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
